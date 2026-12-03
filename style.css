@@ -28,6 +28,14 @@ a:hover{
 }
 /* Challenge 11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
 .main{
+  display:flex
   font-size: 19;
   color: navy;
 }
+
+.culture{
+  display:flex
+  font-size: 19;
+  color: navy;
+}
+
