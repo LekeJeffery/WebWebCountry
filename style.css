@@ -31,6 +31,8 @@ a:hover{
   display:flex;
   font-size: 19;
   color: navy;
+  justify-content: center;
+
 }
 
 .culture{
@@ -46,4 +48,27 @@ a:hover{
   color: navy;
 }
 
+.geographytext{
+  display:flex;
+  justify-content: left;
+  align-items: left;
+  font-size:19;
+  color: navy;
+}
 
+.historytext{
+  display:flex;
+  justify-content: left;
+  align-items: left;
+  font-size:19;
+  color: navy;
+}
+.map{
+  display: flex;
+  justify-content: center;
+}
+
+.flag{
+  display: flex;
+  justify-content: center;
+}
