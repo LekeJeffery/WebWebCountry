@@ -83,4 +83,6 @@ a:hover{
 .container img{
   flex:1;
   margin:20px;
+  border-color: aliceblue;
+  border-radius: 2%;
 }
