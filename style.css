@@ -2,7 +2,7 @@ nav{
   padding:5px
 }
 nav a{
-  color:black;
+  color:azure;
   margin:0 10px 0 10px;
   display:inline-block;
   width:20%;
@@ -121,6 +121,3 @@ a:hover{
   border: 2px solid crimson;
 }
 
-.top a{
-  color:aliceblue;
-}
