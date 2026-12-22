@@ -65,6 +65,7 @@ a:hover{
 }
 
 .geographytext img{
+  border: 2px solid aliceblue;
   margin:15px;
 }
 
@@ -84,6 +85,7 @@ a:hover{
 }
 
 .historytext img{
+  border:2px solid cadetblue;
   margin:20px;
 }
 
@@ -102,6 +104,7 @@ a:hover{
   align-items: center;
 }
 .container img{
+  border:2px solid gainsboro;
   margin:30px;
 }
 
@@ -115,7 +118,7 @@ a:hover{
 
 .side img{
   margin:20px;
-  border:aliceblue;
+  border: 2px solid crimson;
 }
 
 .top a{
