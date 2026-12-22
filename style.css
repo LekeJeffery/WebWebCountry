@@ -115,4 +115,9 @@ a:hover{
 
 .side img{
   margin:20px;
+  border:aliceblue;
+}
+
+.top a{
+  color:aliceblue;
 }
