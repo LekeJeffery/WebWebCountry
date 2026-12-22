@@ -73,9 +73,21 @@ a:hover{
 
 .historytext{
   display:flex;
+  justify-content: center;
+  align-items: center;
   font-size:19;
   color: aliceblue;
 }
+
+.historytext p{
+  margin:20px;
+}
+
+.historytext img{
+  margin:20px;
+}
+
+
 
 
 .flag{
